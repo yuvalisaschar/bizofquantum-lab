@@ -4,7 +4,7 @@ Two players who can't communicate win the CHSH game at most 75% of the time on a
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuvalisaschar/bizofquantum-lab/blob/main/01-entanglement-game/entanglement_game.ipynb)
 
-[Notebook](entanglement_game.ipynb) · [Essay](https://bizofquantum.com/essays/03)
+[Notebook](entanglement_game.ipynb) · [Lab page](https://bizofquantum.com/lab/01) · [Essay](https://bizofquantum.com/essays/03)
 
 ## Results (December 25, 2026)
 
