@@ -27,6 +27,12 @@ Counts from the real chip, 1,000 rounds for each pair of questions, with no erro
 
 This is not a strict Bell test: both qubits are on one chip, and the questions were not drawn at random each round. The notebook explains what the result does and doesn't show.
 
+## From my circuit to the chip's gates
+
+The chip has no Hadamard or CNOT gate of its own. This is how the first circuit was translated:
+
+![The circuit as written, and the same circuit in the chip's own gates, grouped by the gate each group stands for](circuit-translation.png)
+
 ## Running it
 
 The simulator parts run for free in Google Colab, with nothing to install on your computer. The real-chip part needs a free IBM Quantum account and an API key, saved in Colab under Secrets as `IBM_KEY`.
