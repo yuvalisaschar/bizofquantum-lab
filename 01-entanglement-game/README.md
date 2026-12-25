@@ -1,6 +1,6 @@
 # 01: The game that entanglement wins
 
-Two players who can't communicate win the CHSH game at most 75% of the time on average without entanglement. We played it with entangled qubits, on a simulator and on a real IBM quantum computer.
+Two players who can't communicate win the CHSH game at most 75% of the time on average without entanglement. I played it with entangled qubits, on a simulator and on a real IBM quantum computer.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuvalisaschar/bizofquantum-lab/blob/main/01-entanglement-game/entanglement_game.ipynb)
 
